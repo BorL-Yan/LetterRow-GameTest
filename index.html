@@ -38,9 +38,10 @@
     <div id="info" hidden></div>
     <div id="unity-warning"></div>
 
+    <script src="game-data.js?v=20261224-153243"></script>
     <script>
       // Filled in by Tools → Build → WebGL → GitHub Pages. A manual build keeps the placeholder.
-      var BUILD_STAMP = "20261223-001558";
+      var BUILD_STAMP = "20261224-153243";
       var stamped = BUILD_STAMP.indexOf("__") !== 0;
       var query = new URLSearchParams(location.search);
 
@@ -168,7 +169,8 @@
       }
 
 
-      checkForNewBuild().then(function () {
+      // Levels and texts from GitHub (game-data.js): the first scene is already built from them.
+      Promise.all([checkForNewBuild(), window.GameData && window.GameData.ready]).then(function () {
         var script = document.createElement("script");
         script.src = buildUrl + "/WebGL.loader.js" + v;
         script.onload = function () {
