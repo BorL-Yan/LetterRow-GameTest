@@ -38,10 +38,10 @@
     <div id="info" hidden></div>
     <div id="unity-warning"></div>
 
-    <script src="game-data.js?v=20261229-020247"></script>
+    <script src="game-data.js?v=20261229-045310"></script>
     <script>
       // Filled in by Tools → Build → WebGL → GitHub Pages. A manual build keeps the placeholder.
-      var BUILD_STAMP = "20261229-020247";
+      var BUILD_STAMP = "20261229-045310";
       var stamped = BUILD_STAMP.indexOf("__") !== 0;
       var query = new URLSearchParams(location.search);
 
@@ -60,7 +60,7 @@
       var loadingText = document.querySelector("#loading-text");
       var warningBanner = document.querySelector("#unity-warning");
       document.querySelector("#loading-version").textContent =
-        "версия " + "1.0" + (stamped ? " · сборка " + BUILD_STAMP : "");
+        "версия " + "0.1.0" + (stamped ? " · сборка " + BUILD_STAMP : "");
 
       // A newer build was pushed while this page sat in the browser cache: reload onto it.
       function checkForNewBuild() {
@@ -101,7 +101,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "LetterRow",
-        productVersion: "1.0",
+        productVersion: "0.1.0",
         showBanner: unityShowBanner,
       };
       // ?dpr=1 renders at CSS-pixel resolution (performance test); default = the screen's real pixels.
